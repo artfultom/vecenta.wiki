@@ -1,4 +1,8 @@
+handshake phase
+
+
 sending phase
+request
 <table>
   <tr>
     <td colspan="1">length (int32)</td><td colspan="5">body (byte array)</td>
@@ -22,3 +26,5 @@ example.
     <td colspan="1">4</td><td colspan="1">param0</td>
   </tr>
 </table>
+
+response
