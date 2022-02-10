@@ -23,7 +23,7 @@ example.
   <tr>
     <td colspan="1"></td>
     <td colspan="1">4</td><td colspan="1">echo</td>
-    <td colspan="1">4</td><td colspan="1">param0</td>
+    <td colspan="1">6</td><td colspan="1">param0</td>
   </tr>
 </table>
 
